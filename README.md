@@ -56,7 +56,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=hhd517&hide_border=true&background=00000000&ring=8FB8E5&fire=A9CBE8&currStreakLabel=8FB8E5&sideLabels=D9D9D6&currStreakNum=D9D9D6&sideNums=D9D9D6&dates=D9D9D6" width="60%" />
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=hhd517&hide_border=true&background=00000000&ring=8FB8E5&fire=A9CBE8&currStreakLabel=8FB8E5&sideLabels=D9D9D6&currStreakNum=D9D9D6&sideNums=D9D9D6&dates=D9D9D6" width="60%" />
 
 </div>
 
