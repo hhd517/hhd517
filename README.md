@@ -1,4 +1,6 @@
-![header](https://capsule-render.vercel.app/api?type=blur&height=180&color=gradient&text=Hyedam&desc=Backend%20Developer&descAlign=60&descAlignY=16&fontColor=D9D9D6)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=140&color=0:A78BFA,100:60A5FA&text=Hyedam%27s%20GitHub&fontColor=D9D9D6&fontSize=50" />
+</p>
 
 ---
 
