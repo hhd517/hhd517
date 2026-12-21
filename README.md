@@ -8,12 +8,24 @@
 
 ## 📌 Projects
 
-| 프로젝트 | 설명 | 기술 |
-|---|---|---|
-| [HALO](https://github.com/HALO-UMC/HALO-SERVER) | 부모님과 함께 기록하는 가족 앱 (UMC 10기 팀, Google Play 출시)<br>PR 28건 · N+1 배치 조회 개선, 2/29 기념일 오류 수정, 테스트 코드 보강 | Spring Boot, JPA, MySQL |
-| [WaitClass](https://github.com/hhd517/waitclass) | 수강신청 대기열 시스템 (개인)<br>SERIALIZABLE + 재시도로 동시성 처리, 인덱스로 조회 28.5ms → 7.3ms | Spring JDBC, PostgreSQL |
-| [Re:Capture](https://github.com/pirogramming/ReCapture) | 캡처·사진을 목적과 맥락으로 자동 분류하는 AI 스마트 갤러리 (Pirogramming 24기 팀, BE)<br>구글 포토 연동·Import Job API, Picker API 기반 구조 변경, 사진 수집·중복 제거, 소셜로그인 흐름 수정 | Django |
-| [Root Backend Study](https://github.com/hhd517/root-backend-study) | Root 백엔드 스터디 1기 과제, 멘토 코드 리뷰를 받으며 개선 | Java, Spring Boot |
+### 🏠 [HALO](https://github.com/HALO-UMC/HALO-SERVER)
+부모님과 함께 기록하는 가족 앱 · UMC 10기 팀 · Google Play 출시  
+`Spring Boot` `JPA` `MySQL`
+- N+1 배치 조회 개선, 2/29 기념일 오류 수정, 테스트 코드 보강 등 PR 28건
+
+### ⏳ [WaitClass](https://github.com/hhd517/waitclass)
+수강신청 대기열 시스템 · 개인  
+`Spring JDBC` `PostgreSQL`
+- SERIALIZABLE + 재시도로 동시 신청 처리, 인덱스로 조회 28.5ms → 7.3ms
+
+### 🖼️ [Re:Capture](https://github.com/pirogramming/ReCapture)
+캡처·사진을 자동 분류하는 AI 스마트 갤러리 · Pirogramming 24기 팀 BE  
+`Django`
+- 구글 포토 연동·Import Job API, 사진 수집·중복 제거, 소셜로그인 흐름 수정
+
+### 🌱 [Root Backend Study](https://github.com/hhd517/root-backend-study)
+Root 백엔드 스터디 1기 · 멘토 코드 리뷰를 받으며 과제 개선  
+`Java` `Spring Boot`
 
 ---
 
