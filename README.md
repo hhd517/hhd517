@@ -4,21 +4,55 @@
 
 ---
 
-<p align="center">서비스를 출시하고, 발견한 문제를 원인부터 찾아 고치는 백엔드 개발자 한혜담입니다.</p>
+<p align="center">사용자가 더 편해지는 방법을 끝까지 고민하는 개발자입니다.</p>
 
 ## 📌 Projects
 
-**[HALO](https://github.com/HALO-UMC/HALO-SERVER)** · 부모님과 함께 기록하는 가족 앱 (UMC 10기 팀, Google Play 출시) `Spring Boot` `JPA` `MySQL`  
-└ N+1 배치 조회 개선, 2/29 기념일 오류 수정, 테스트 코드 보강 등 PR 28건
+<details>
+<summary><b>🏠 HALO</b> · 가족 기록 앱 · UMC 10기 Server · Google Play 출시</summary>
+<br>
 
-**[WaitClass](https://github.com/hhd517/waitclass)** · 수강신청 대기열 시스템 (개인) `Spring JDBC` `PostgreSQL`  
-└ SERIALIZABLE + 재시도로 동시 신청 처리, 인덱스로 조회 28.5ms → 7.3ms
+`Spring Boot` `JPA` `MySQL` · [Repository](https://github.com/HALO-UMC/HALO-SERVER)
 
-**[Re:Capture](https://github.com/pirogramming/ReCapture)** · AI 스마트 갤러리 (Pirogramming 24기 팀, BE) `Django`  
-└ 구글 포토 연동·Import Job API, 사진 수집·중복 제거, 소셜로그인 흐름 수정
+- 스토리북 목록·홈 조회의 **N+1 쿼리를 배치 조회**로 개선
+- 2/29 반복 기념일에서 나던 **500 오류의 원인**을 찾아 수정
+- 태그 조합 추천 오류 수정, **테스트 코드** 보강 · PR 28건
 
-**[Root Backend Study](https://github.com/hhd517/root-backend-study)** · Root 백엔드 스터디 1기 `Java` `Spring Boot`  
-└ 멘토 코드 리뷰를 받으며 과제 개선
+</details>
+
+<details>
+<summary><b>⏳ WaitClass</b> · 수강신청 대기열 시스템 · 개인 프로젝트</summary>
+<br>
+
+`Spring JDBC` `PostgreSQL` · [Repository](https://github.com/hhd517/waitclass)
+
+- **SERIALIZABLE + 재시도**로 동시 신청 시 정원 초과 방지
+- 데드락을 **락 순서 고정**으로 해결
+- 인덱스로 조회 **28.5ms → 7.3ms**
+
+</details>
+
+<details>
+<summary><b>🖼️ Re:Capture</b> · AI 스마트 갤러리 · Pirogramming 24기 Backend</summary>
+<br>
+
+`Django` · [Repository](https://github.com/pirogramming/ReCapture)
+
+- **구글 포토 연동**과 Import Job API 구현
+- 불러오기를 **Picker API 기반**으로 변경, 이미지 깨짐 수정
+- 사진 수집·**중복 제거**, 소셜로그인 흐름 수정
+
+</details>
+
+<details>
+<summary><b>🌱 Root Backend Study</b> · 멘토 코드 리뷰 스터디 1기</summary>
+<br>
+
+`Java` `Spring Boot` · [Repository](https://github.com/hhd517/root-backend-study)
+
+- Spring Boot 과제를 진행하며 **멘토 PR 리뷰**를 받고 코드 개선
+
+</details>
 
 ---
 
