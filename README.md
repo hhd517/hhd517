@@ -15,7 +15,7 @@
 `Spring Boot` `JPA` `MySQL` · [Repository](https://github.com/HALO-UMC/HALO-SERVER)
 
 - 스토리북 목록·홈 조회의 **N+1 쿼리를 배치 조회**로 개선
-- 2/29 반복 기념일에서 나던 **500 오류의 원인**을 찾아 수정
+- 기념일 날짜 계산 로직 공통화, **음력 기념일 날짜 오류** 수정
 - 태그 조합 추천 오류 수정, **테스트 코드** 보강 · PR 28건
 
 </details>
